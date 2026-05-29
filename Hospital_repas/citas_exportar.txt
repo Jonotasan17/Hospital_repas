@@ -1,0 +1,5 @@
+id_paciente, id_medico, fecha, hora
+9,3,1,Lunes,9
+10,4,1,Lunes,10
+11,5,2,Martes,11
+12,6,2,Miercoles,8
